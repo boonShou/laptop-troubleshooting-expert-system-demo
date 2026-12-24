@@ -95,8 +95,9 @@ flowchart LR
 
 ---
 
-## Author
+## Authors
 
-**BOON SHOUNG A/L KOK HOE**  
-Computer Science (Artificial Intelligence) Student — Universiti Teknikal Malaysia Melaka (UTeM)  
-GitHub: [@boonShou](https://github.com/boonShou)
+Computer Science (Artificial Intelligence) Students — Universiti Teknikal Malaysia Melaka (UTeM)
+
+- **BOON SHOUNG A/L KOK HOE** — [@boonShou](https://github.com/boonShou)
+- **KHOR SOON KEAT** — [@soonkeat4762-star](https://github.com/soonkeat4762-star)
