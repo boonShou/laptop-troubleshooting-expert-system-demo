@@ -76,11 +76,11 @@ It diagnoses laptop hardware and Windows software issues using a genuine **CLIPS
 
 ```mermaid
 flowchart LR
-    U[User Browser] --> F[Flask Web Interface]
-    F --> V[Allowlist Validation & Session State]
-    V --> C[Isolated CLIPS Environment]
-    C --> R[133 Forward-Chaining Rules & Salience Layers]
-    R --> T[Diagnostic Conclusion + Firing Trace]
+    U["User Browser"] --> F["Flask Web Interface"]
+    F --> V["Allowlist Validation & Session State"]
+    V --> C["Isolated CLIPS Environment"]
+    C --> R["133 Forward-Chaining Rules & Salience Layers"]
+    R --> T["Diagnostic Conclusion & Firing Trace"]
     T --> U
 ```
 
